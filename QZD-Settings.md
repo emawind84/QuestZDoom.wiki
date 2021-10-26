@@ -10,31 +10,31 @@ Other options available are 60, 72, 80, 90 and 120Hz if the headset support it.
 Dynamic Light Options
 ---
 
-`Light shadowmaps` - better to keep disabled
+`Light shadowmaps` - Better to keep disabled, walls will generate shadows depending on dynamic lights nearby.
 
-`Light buffer type` - choose `SSBO` for better stability, on Quest 1 `UBO` can be used instead to improve fps.
+`Light buffer type` - Choose `SSBO` for better stability, on Quest 1 `UBO` can be used instead to improve fps.
 
-`Light cull distance` - how far dynamic lights are rendered in relation to the player camera. Keeping this value relatively low can improve performance on big rooms with many dynamic lights. Lights behind walls do not cause any problems and they are not affected by this option.
+`Light cull distance` - How far dynamic lights are rendered in relation to the player camera. Keeping this value relatively low can improve performance on big rooms with many dynamic lights. Lights behind walls do not cause any problems and they are not affected by this option.
 
-`Light max intensity (range)`
+`Light max intensity (range)` - How far a dynamic light can go, this option is important for boosting performance when using flashlight.
 
-`Max collected sub sectors`
+`Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under 1000. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same. time.
 
 OpenGL Options
 ---
 
-`Sprite Cull Distance`
+`Sprite Cull Distance` - How far sprites are rendered in relation to the player camera. Monsters will still be there, you just don't see them but they might see you!
 
-`Wall Cull Distance`
+`Wall Cull Distance` - How far walls are rendered in relation to the player camera.
 
-`Global fade`
+`Global fade` - Add a global fade to the entire map, good if you want to use low cull distance for walls and sprites and you don't want to see the pop in and pop out, also it will replace the skybox with the selected fade color. It will greatly improve performance when outside or when the skybox is visible.
 
-`Global fade density`
+`Global fade density` - Increase or decrease the fog density
 
-`Global fade gradient`
+`Global fade gradient` - Just play with it, I don't know how to explain it...
 
-`Global fade color`
+`Global fade color` - Change the fade color, try with black but any color is cool depending on the map.
 
-`Render the skydome`
+`Render the skydome` - Will replace the skybox with a color matching the original skybox, it will improve performance quiet a lot.
 
-`Reflections`
+`Reflections` - Just keep them disabled, performance are greatly affected by reflections.
