@@ -5,7 +5,7 @@ Video Options
 
 `Refresh Rate` - Change the display refresh rate directly in game
 The default value is `auto`, it will use the default display refresh or the refresh from the command line parameter `--refresh`.
-Other options available are 60, 72, 80, 90 and 120Hz if the headset support it.
+Other options available are `60`, `72`, `80`, `90` and `120Hz` if the headset support it.
 
 Dynamic Light Options
 ---
@@ -16,16 +16,18 @@ Dynamic Light Options
 
 `Light cull distance` - How far dynamic lights are rendered in relation to the player camera. Keeping this value relatively low can improve performance on big rooms with many dynamic lights. Lights behind walls do not cause any problems and they are not affected by this option.
 
-`Light max intensity (range)` - How far a dynamic light can go, this option is important for boosting performance when using flashlight.
+`Light max intensity (range)` - How far a dynamic light can go, this option is important for boosting performance when using flashlight. I recommend to keep this value relatively low, the default value `1000` is just fine.
 
-`Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under 1000. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same. time.
+`Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under `1000`. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same. time.
 
 OpenGL Options
 ---
 
 `Sprite Cull Distance` - How far sprites are rendered in relation to the player camera. Monsters will still be there, you just don't see them but they might see you!
+Recommended value: `2000`.
 
 `Wall Cull Distance` - How far walls are rendered in relation to the player camera.
+Recommended value: `3000`.
 
 `Global fade` - Add a global fade to the entire map, good if you want to use low cull distance for walls and sprites and you don't want to see the pop in and pop out, also it will replace the skybox with the selected fade color. It will greatly improve performance when outside or when the skybox is visible.
 
