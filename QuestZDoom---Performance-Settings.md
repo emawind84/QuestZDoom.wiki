@@ -18,7 +18,7 @@ Dynamic Light Options
 
 `Light max intensity (range)` - How far a dynamic light can go, this option is important for boosting performance when using flashlight. I recommend to keep this value relatively low, the default value `1000` is just fine.
 
-`Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under `1000`. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same. time.
+`Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under `1000`. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same time.
 
 OpenGL Options
 ---
