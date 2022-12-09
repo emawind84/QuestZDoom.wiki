@@ -1,4 +1,3 @@
-# Dual Wield Update
 
 ![image](https://c.tenor.com/gNAA3BbLFEIAAAAC/tomb-raider-tomb-raider-gifs.gif)
 
