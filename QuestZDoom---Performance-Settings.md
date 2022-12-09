@@ -3,8 +3,8 @@ There are several settings added to QuestZDoom to improve performance on VR. The
 Video Options
 ---
 
-`Refresh Rate` - Change the display refresh rate directly in game
-The default value is `auto`, it will use the default display refresh or the refresh from the command line parameter `--refresh`.
+`Refresh Rate` - Change the display refresh rate directly in game.
+The default value is `auto` and it will use the default display refresh or the refresh from the command line parameter `--refresh`.
 Other options available are `60`, `72`, `80`, `90` and `120Hz` if the headset support it.
 
 Dynamic Light Options
