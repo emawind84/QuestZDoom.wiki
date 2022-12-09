@@ -1,5 +1,3 @@
-# QuestZDoom Release 11 - What Changes
-
 ## API Changes
 
 ### SpawnSubMissile
