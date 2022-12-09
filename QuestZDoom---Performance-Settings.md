@@ -20,6 +20,13 @@ Dynamic Light Options
 
 `Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under `1000`. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same time.
 
+`Max wall lights` - Total number of lights affecting walls. Can be tuned to improve performance.
+
+`Max flat lights` - Total number of lights affecting flat objects. Can be tuned to improve performance.
+
+`Light range limit` - Limit the light contribution of a single light source to the overall illumination of the place surrounding the light source.
+Greatly improve performance with many light sources positioned a short distance from each other.
+
 OpenGL Options
 ---
 
