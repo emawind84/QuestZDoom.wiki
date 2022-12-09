@@ -54,14 +54,18 @@ The following flags can be used to tell to shoot from the offhand instead of mai
 `RAF_ISOFFHAND`
 
 
-### Actor **SpawnSubMissile**(Class<Actor> type, Actor target, int aimflags = 0, double angle = 1e37)
-  _New parameters:_
+### SpawnSubMissile
+
+Actor **SpawnSubMissile**(Class<Actor> type, Actor target, int aimflags = 0, double angle = 1e37)
+> _New parameters:_
   * **aimflags**:  the following flags are available:
     - `ALF_ISOFFHAND` - the weapon should be considered as offhand weapon.
   * **angle**: change the angle of the missile velocity vector (default to player angle).
 
-### Actor, Actor **SpawnPlayerMissile**(class<Actor> type, double angle = 1e37, double x = 0, double y = 0, double z = 0, out FTranslatedLineTarget pLineTarget = null, bool nofreeaim = false, bool noautoaim = false, int aimflags = 0, double pitch = 1e37)
-  _New parameters:_
+### SpawnPlayerMissile
+
+Actor, Actor **SpawnPlayerMissile**(class<Actor> type, double angle = 1e37, double x = 0, double y = 0, double z = 0, out FTranslatedLineTarget pLineTarget = null, bool nofreeaim = false, bool noautoaim = false, int aimflags = 0, double pitch = 1e37)
+> _New parameters:_
   * **aimflags**:  the following flags are available:
     - `ALF_ISOFFHAND` - the weapon should be considered as offhand weapon.
   * **pitch**: can be used to change the pitch of the missile, default to player pitch.
