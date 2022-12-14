@@ -20,12 +20,20 @@ Dynamic Light Options
 
 `Max collected sub sectors` - Every walls (included ceilings and floors) and sprites are affected by dynamic lights, by changing this option we tell the engine to search for more or less objects that need to change their light, if affected by the dynamic light nearby. I recommend to keep this option under `1000`. If set too low might add strange light artefacts. This option is important for boosting performance when moving and using flashlight at the same time.
 
+---
+
 `Max wall lights` - Total number of lights affecting walls. Can be tuned to improve performance.
 
 `Max flat lights` - Total number of lights affecting flat objects. Can be tuned to improve performance.
 
 `Light range limit` - Limit the light contribution of a single light source to the overall illumination of the place surrounding the light source.
 Greatly improve performance with many light sources positioned a short distance from each other.
+
+![image](https://cdn.discordapp.com/attachments/1039438045398712360/1039571480838684692/image.png)
+
+You can disable the three options by lowering the values down to 0 so you can compare before and after.
+You should also play with 'Light cull distance'.
+If you lower the last three options too much lights will start switching off depending on where you look and where you are, you can reduce the cull distance to reduce this kind of effect.
 
 OpenGL Options
 ---
@@ -47,3 +55,5 @@ Recommended value: `3000`.
 `Render the skydome` - Will replace the skybox with a color matching the original skybox, it will improve performance quiet a lot.
 
 `Reflections` - Just keep them disabled, performance are greatly affected by reflections.
+
+---
