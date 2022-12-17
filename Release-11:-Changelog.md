@@ -1,46 +1,161 @@
-## qzd3.88-r11rc10 (2022-12-14)
+## qzd3.88-r11 (2022-12-15)
 
-[a2f0b16c67](https://github.com/emawind84/gzdoom/commit/a2f0b16c676c1a4c43c799585334b0d8a25c1e73) (Emanuele Disco, 2022-12-14)
-> fix: fixed indentation for some menu options
+[527b052](https://github.com/emawind84/gzdoom/commit/527b0527ee7ad9f8c164a689b6b260c12f769adf) (Emanuele Disco, 2022-12-17)
+> feat: merry christmas! Added a temporary mod to experience Christmas in hell!
 
-[a365afa74c](https://github.com/emawind84/gzdoom/commit/a365afa74cd9e4eaaf67b66a3d9246440fe08520) (Emanuele Disco, 2022-12-14)
+[b3794e0](https://github.com/emawind84/gzdoom/commit/b3794e0b4e9c9b4a52962a6c827a2acea55b9383) (Emanuele Disco, 2022-12-14)
+> feat: added PrepareEnvironment JNI callback that prepare the environment - removed the chdir call and moved inside the new method where we also set the progdir variable used by ExpandEnvVars - refactored and cleaned up the activity create method
+
+[ee42913](https://github.com/emawind84/gzdoom/commit/ee4291310c391c6af61526449809c26ef5b156f5) (Emanuele Disco, 2022-12-14)
+> feat: added a reload function to the main activity that can be used to restart the game
+
+[70c1313](https://github.com/emawind84/gzdoom/commit/70c131378def3646ee34ea6ec40b94cdb38e1483) (Emanuele Disco, 2022-12-08)
+> fix: request storage permission without the need of closing the app, if it is the first time installing the app it will crash since it can't find any iwad to start the game.
+
+[95babe9](https://github.com/emawind84/gzdoom/commit/95babe9607431d79d399a9d9fe50d9e81decbc74) (Emanuele Disco, 2022-12-08)
+> feat: removed questzdoom info and credits from the cheat menu mod, moved into main menudef - also added the give all cheat under the command 'Give me everything!'
+
+[ce1aa8a](https://github.com/emawind84/gzdoom/commit/ce1aa8ab1b0ff56d445904cb01e6a4dd9e55648a) (Emanuele Disco, 2022-12-05)
+> - added three variables to offset the position of the weapon in vr
+
+[23026e9](https://github.com/emawind84/gzdoom/commit/23026e9b5f9f81d4961e075621859cffc0216afe) (Emanuele Disco, 2022-11-26)
+> Revert "- copy cheat-menu and laser-sight mods only if they are not present in the mods folder"
+
+[570bf49](https://github.com/emawind84/gzdoom/commit/570bf494c69a762abae3fd396b93efc2797930c2) (Emanuele Disco, 2022-11-19)
+> - changed event for main controller btn 2 to key BACKSPACE when dominant grip pushed
+
+
+[7ebfcfe546](https://github.com/emawind84/gzdoom/commit/7ebfcfe5467b8982585df7ad7c45b95ea5522471) (Emanuele Disco, 2022-12-15)
+> fix: fixed description for profile menu and moved the experimental menu after video options
+
+[e0d781d388](https://github.com/emawind84/gzdoom/commit/e0d781d388f3b6969e4833bf8e03e8037074a3d7) (Emanuele Disco, 2022-12-14)
+> feat: experimental menu can be enabled without restarting the game, by turning on the respective option in the misc menu
+
+[94846ceef6](https://github.com/emawind84/gzdoom/commit/94846ceef6e2b49827dbee124306337fd99f9b28) (Emanuele Disco, 2022-12-14)
 > fix: moved the profile menu and other wip options into the experimental menu
 
-[791977353c](https://github.com/emawind84/gzdoom/commit/791977353ca3541de52817b321647f3c82b7d824) (Emanuele Disco, 2022-12-14)
+[ee98aeb319](https://github.com/emawind84/gzdoom/commit/ee98aeb319ffdc12cccee1ea36370130aaf545e2) (Emanuele Disco, 2022-12-14)
 > feat: added menu experimental options and added the setting menu_showexperimental in miscoptions to toggle the menu
 
-[9cafba0ebf](https://github.com/emawind84/gzdoom/commit/9cafba0ebf998e9cdd44c43ae3c98cca3f37be89) (Emanuele Disco, 2022-12-14)
+[dc425a7231](https://github.com/emawind84/gzdoom/commit/dc425a7231dde9c7213028ec553496b8e24fc18f) (Emanuele Disco, 2022-12-14)
 > feat: added new option Experimental to the statement IfOption for menu definition
 
-[8d8f47ac49](https://github.com/emawind84/gzdoom/commit/8d8f47ac49212acbba8e99eb24aa7aec2050fead) (Emanuele Disco, 2022-12-13)
-> feat: adding commandline profile to menu
+[1f1c1e15bd](https://github.com/emawind84/gzdoom/commit/1f1c1e15bdba17e558228ec1e647c654c7a96a4a) (Emanuele Disco, 2022-12-17)
+> feat: - PrepareEnvironment is used by the java activity on start up to prepare the environment, change the current directory and set the progdir variable. - M_GetActiveProfile is used to get the active profile used before the reloading of the application.
 
-[3b50f320ec](https://github.com/emawind84/gzdoom/commit/3b50f320ecd544bbe85c07aeb6860437ed8304ec) (Emanuele Disco, 2022-12-09)
-> Merge from g3.3mgw
+[9dee575f16](https://github.com/emawind84/gzdoom/commit/9dee575f16b5df73dc3fad34cf7968252bb9eead) (Emanuele Disco, 2022-12-17)
+> feat: Added a profile submenu to the options menu (WIP) the location will change on next commits.
 
-[ef0a4b2ab4](https://github.com/emawind84/gzdoom/commit/ef0a4b2ab461a1bfc30d2485c13c6929f61f77e1) (Emanuele Disco, 2022-12-09)
+[2d59a5ef44](https://github.com/emawind84/gzdoom/commit/2d59a5ef44ca16a28d72be9085e7aa9b78fa3042) (Emanuele Disco, 2022-12-17)
+> feat: - added new cvar cmdlineprofile - added new CommandLineProfileMenu to list all profiles availables. - InitCommandLineProfileMenu will search for profiles availables through FileSearch.Directories and program root directory. The current implementation search for commandline.txt files properly named
+
+[9b95cef8a3](https://github.com/emawind84/gzdoom/commit/9b95cef8a37a63738ce6a3702a4fda79f050e12c) (Emanuele Disco, 2022-12-14)
+> fix: fixed indentation for some menu options
+
+[34a8358c95](https://github.com/emawind84/gzdoom/commit/34a8358c955b7ad551f5eda0b4b85e1ecc6377f4) (Emanuele Disco, 2022-12-14)
+> feat: added color parameter to Submenu option menu command
+
+[3dec8520ac](https://github.com/emawind84/gzdoom/commit/3dec8520ac8e259bfa528df34e69ea7d9dfccc35) (Emanuele Disco, 2022-12-17)
+> feat: added christmas mod just for the end of the year!
+
+[107cb1ff8c](https://github.com/emawind84/gzdoom/commit/107cb1ff8c9114088e6f8dc0d4c6cb04cb36cffe) (Emanuele Disco, 2022-12-15)
+> fix: renamed some of the menus added for questzdoom and cleaned up a little bit
+
+[f40338e662](https://github.com/emawind84/gzdoom/commit/f40338e66281310d80e6d9a1379dec97c8d88620) (Emanuele Disco, 2022-12-17)
+> fix: added missing action modifier to A_SoundVolume and A_SoundPitch degression added at commit 736acabc3a7b90e95ddd3127efffab9f2784ff7b
+
+[888e696bb9](https://github.com/emawind84/gzdoom/commit/888e696bb9a1173cfe13315dac9802c721713fe1) (Emanuele Disco, 2022-12-16)
+> feat: added questzdoom logo to info and credits menus
+
+[3e052987b0](https://github.com/emawind84/gzdoom/commit/3e052987b064c06b11fe00a632d73103923900cd) (Emanuele Disco, 2022-12-17)
+> Merge branch 'g3.3mgw'
+
+[2c198d128b](https://github.com/emawind84/gzdoom/commit/2c198d128b4409cd3fdddb802aa8140d96434ee4) (Emanuele Disco, 2022-12-16)
+> feat: moved weapons options to a separate menu under vr options menu
+
+[ad87f31768](https://github.com/emawind84/gzdoom/commit/ad87f31768d8069ccbede90f346e1c21ecfc1314) (Emanuele Disco, 2022-12-15)
+> fix: added a null check to GetConfigPath for the Args object, Args is null when this method is invoked before qzdoom is started, and we need to use FGameConfigFile to retrieve the profile name before starting the game. Also added a path to the current program directory QuestZDoom in FileSearch.Directories, this is required in order to find files and directory in the root folder of QuestZDoom
+
+[c810e43a2e](https://github.com/emawind84/gzdoom/commit/c810e43a2e11457a2f2f2773e01cc66a4462747b) (Emanuele Disco, 2022-12-14)
+> feat: added new command qzd_restart to restart questzdoom
+
+[21cfa05a84](https://github.com/emawind84/gzdoom/commit/21cfa05a843327fb160ff10ae50b39926a726ed4) (Emanuele Disco, 2022-12-16)
+> feat: added StaticPatch to OptionMenu items
+
+[fd063be66d](https://github.com/emawind84/gzdoom/commit/fd063be66d9ca3a2796e8a1dc5e089db03627fde) (Emanuele Disco, 2022-12-09)
 > fix: added new option to misc menu to enable the spawn offset for weapon action functions, disabled by default since it breaks mods using offset based on player height and position.
 
-[e9b0b0438c](https://github.com/emawind84/gzdoom/commit/e9b0b0438ca88faa5814af6b29b4086f95dc1c99) (Emanuele Disco, 2022-12-09)
+[b5e5d11794](https://github.com/emawind84/gzdoom/commit/b5e5d117948e59a6aadcb1f86f66d198d51a950c) (Emanuele Disco, 2022-12-09)
 > fix: made vr option menu a little more concise and clear by removing redundant words
 
-[dc1b4a6890](https://github.com/emawind84/gzdoom/commit/dc1b4a6890fde8f9da864ef0bfc96cbf122918fb) (Emanuele Disco, 2022-12-09)
+[e6db3f82f1](https://github.com/emawind84/gzdoom/commit/e6db3f82f1fde5a1c2d359b26597c7ad92988f9b) (Emanuele Disco, 2022-12-09)
 > fix: wrong label for load brighmap definitions in the misc menu
 
-[08f31089db](https://github.com/emawind84/gzdoom/commit/08f31089db3b2c178d1aa40f6fb629332e83bff5) (Emanuele Disco, 2022-12-09)
+[9c17d58406](https://github.com/emawind84/gzdoom/commit/9c17d5840620c21ca9bdbac46803a9171826ef18) (Emanuele Disco, 2022-12-09)
 > fix: A_ZoomFactor should probably be disabled,  for now I just removed the vr_recoil check since it doesn't make much sense.
 
-[7f06328168](https://github.com/emawind84/gzdoom/commit/7f063281681a8317083028ccadb0e5cc5326a508) (Emanuele Disco, 2022-12-09)
+[f3be12b539](https://github.com/emawind84/gzdoom/commit/f3be12b5393444bbb8644c87812cd8281f724528) (Emanuele Disco, 2022-12-09)
 > fix: replaced players[consoleplayer] with self->player for some actions
 
-[ae2f0193fe](https://github.com/emawind84/gzdoom/commit/ae2f0193fe402de98c4c636bcab8091bc02c7ac0) (Emanuele Disco, 2022-12-08)
+[452fd1a703](https://github.com/emawind84/gzdoom/commit/452fd1a7038095e585ca6fa73ab0fe829ea16240) (Emanuele Disco, 2022-12-08)
 > fix: small change to the warning for weapon (sprite only) options
 
-[ab6fd10751](https://github.com/emawind84/gzdoom/commit/ab6fd10751b9bea8686c7b2d0733701c536e4a64) (Emanuele Disco, 2022-12-08)
+[9fdbe72a3e](https://github.com/emawind84/gzdoom/commit/9fdbe72a3e16ad0a4e89a15d45285e3db8287c31) (Emanuele Disco, 2022-12-08)
 > feat: moved questzdoom info and credits into menudef - I also added myself into the credits
 
-[16de979ded](https://github.com/emawind84/gzdoom/commit/16de979ded8208addc75b55ba916082594c0984b) (Emanuele Disco, 2022-12-08)
+[b9686fe3fd](https://github.com/emawind84/gzdoom/commit/b9686fe3fdc375f1b48d97e3f028ddf6830fd146) (Emanuele Disco, 2022-12-08)
 > fix: A_FireBullets changed default value for Spawnheight from 32 to 0
+
+[0b0a6a6e95](https://github.com/emawind84/gzdoom/commit/0b0a6a6e957a01db7c0fbb6273f1117f4cd8c689) (Emanuele Disco, 2022-12-08)
+> feat: added comment under Weapon (sprite only) section
+
+[8f254be790](https://github.com/emawind84/gzdoom/commit/8f254be7909d00d5a5147bb3ac51e51bf8e72062) (Emanuele Disco, 2022-12-06)
+> fix: when helding two weapons and one of them is auto firing at fast rate, the other will not be able to fire. The player property attackdown is used for both readyweapon and offhandweapon, this create the issue, added a new property for the offhand weapon and refactored the method CheckWeaponFire. Also fixed mugshot tick function so both readyweapon and offhandweapon are checked for the rampagetimer.
+
+[a4ef6ef75c](https://github.com/emawind84/gzdoom/commit/a4ef6ef75c1ad3e7f3fd03815ccae553f11020e8) (Emanuele Disco, 2022-12-06)
+> fix: added flags and channel to P_PlaySpawnSound so we can call the function passing the right weapon channel from P_SpawnPlayerMissile with flag CHANF_OVERLAP
+
+[736acabc3a](https://github.com/emawind84/gzdoom/commit/736acabc3a7b90e95ddd3127efffab9f2784ff7b) (Emanuele Disco, 2022-12-06)
+> fix: A_SoundPitch and A_SoundVolume replace weapon channel with offhand channel if invoker is the offhand weapon
+
+[5cdf3cb7bd](https://github.com/emawind84/gzdoom/commit/5cdf3cb7bde123b2933555951bed777133f80174) (Emanuele Disco, 2022-12-05)
+> - moved some dynamic light options in the advanced section
+
+[c025764270](https://github.com/emawind84/gzdoom/commit/c02576427063d8cdd7f58c4a953a627a14d00247) (Emanuele Disco, 2022-12-05)
+> - A_ChangeVelocity don't alter player velocity if vr_recoil is false
+
+[d50ab380bd](https://github.com/emawind84/gzdoom/commit/d50ab380bd3c4c984e31c94b22c9568980c8a04c) (Emanuele Disco, 2022-12-05)
+> - A_FireProjectile fixed wrong angle and pitch when called from weapon (will use the correct orientation of the weapon in vr)
+
+[323bf21c10](https://github.com/emawind84/gzdoom/commit/323bf21c10047d4ad44d29ea27af609c0e2ec46d) (Emanuele Disco, 2022-12-05)
+> - added three options under vr menu to offset the weapon position in vr
+
+[53869a7ccc](https://github.com/emawind84/gzdoom/commit/53869a7cccd6233a4cb4925599ab4b5816cc4e40) (Emanuele Disco, 2022-12-03)
+> - added rollsprite flag to PhoenixFX2 projectile and also set the roll based on the weapon orientation
+
+[3160364faf](https://github.com/emawind84/gzdoom/commit/3160364faf64ec74a97551d39a28ca70c841cf41) (Emanuele Disco, 2022-12-02)
+> - added three options to misc menu, since we can not change them from the launcher on qzd. load lights, load brightmaps and disable autoload. - removed option for IWAD selection from the menu since it doesn't work on qzd.
+
+[22b4ecf7d4](https://github.com/emawind84/gzdoom/commit/22b4ecf7d4b42b1d25a5fd0999a9661ff7ff7daa) (Emanuele Disco, 2022-12-01)
+> - A_FirePhoenixPL2 will use weapon orientation for x y offset
+
+[a17125622f](https://github.com/emawind84/gzdoom/commit/a17125622f8e56a1045f28197fe50a6b56ba97f8) (Emanuele Disco, 2022-12-01)
+> - A_ThrowGrenade will use weapon orientation to calculate grenade position and velocity
+
+[b2b4b1a43e](https://github.com/emawind84/gzdoom/commit/b2b4b1a43e81a9cd8fde4cf994174dcc0e09488b) (Emanuele Disco, 2022-11-29)
+> - P_RailAttack will use weapon position, yaw, pitch and roll for the offset_xy and offset_z properties.
+
+[7401d798e8](https://github.com/emawind84/gzdoom/commit/7401d798e8d83dea4085c8da7677bd9177922987) (Emanuele Disco, 2022-11-29)
+> - changed LineAttack to handle offset x, y and z properties using yaw, pitch and roll from vr weapon. LAF_ABSPOSITION and LAF_ABSOFFSET flags are not affected by the new logic and mantain the original behavior.
+
+[10be6c9dfd](https://github.com/emawind84/gzdoom/commit/10be6c9dfd247c9aac02124ea4b240961a8e4dc0) (Emanuele Disco, 2022-11-29)
+> - added new flag CVF_RELATIVETOWEAPON to A_ChangeVelocity. When using this flag the velocity vector will be changed in relation to the weapon angle, yaw and roll. The default behavior is retained when this new flag is not passed. CVF_RELATIVE will override the new flag and player angle will be used instead so it should not be used together with the new flag.
+
+[77738e7210](https://github.com/emawind84/gzdoom/commit/77738e72103ca50f002673b10de26e42f57cf66f) (Emanuele Disco, 2022-11-29)
+> - A_SpawnItemEx added new flag SXF_RELATIVETOWEAPON. When this flag is passed to the action, current weapon position, yaw, pitch and roll will be used for the position offset and velocity calculation. The default behavior is retained and player angle will be used to calculate the offset and velocity when this new flag is not passed. SXF_ABSOLUTEPOSITION, SXF_ABSOLUTEVELOCITY and SXF_ABSOLUTEANGLE are ignored when sending the new flag.
+
+[088e22a492](https://github.com/emawind84/gzdoom/commit/088e22a4922e8fec600515bc56ffbe9fcef00b17) (Boondorl, 2022-12-15)
+> Extended MENUDEF Functionality
 
 [2043cec8b1](https://github.com/emawind84/gzdoom/commit/2043cec8b11d47e2a45e5b0bd4d23489fa49e2ca) (Emanuele Disco, 2022-12-09)
 > fix: added missing english label for sv_alwaysspawnmulti
@@ -50,54 +165,6 @@
 
 [40cf21e172](https://github.com/emawind84/gzdoom/commit/40cf21e17233e3c58c040fb6a162f9cc1a99879a) (Rachael Alexanderson, 2020-10-26)
 > - add 'sv_alwaysspawnmulti' dmflags2
-
-[72300784cf](https://github.com/emawind84/gzdoom/commit/72300784cffa744b14f6c5192591fa2e294998f7) (Emanuele Disco, 2022-12-08)
-> feat: added comment under Weapon (sprite only) section
-
-[06b61fee7a](https://github.com/emawind84/gzdoom/commit/06b61fee7aefeaa52296ca4ecc788130288cd6dc) (Emanuele Disco, 2022-12-06)
-> fix: when helding two weapons and one of them is auto firing at fast rate, the other will not be able to fire. The player property attackdown is used for both readyweapon and offhandweapon, this create the issue, added a new property for the offhand weapon and refactored the method CheckWeaponFire. Also fixed mugshot tick function so both readyweapon and offhandweapon are checked for the rampagetimer.
-
-[bf307cb8c2](https://github.com/emawind84/gzdoom/commit/bf307cb8c297755707878b7006748a3d31c5298a) (Emanuele Disco, 2022-12-06)
-> fix: added flags and channel to P_PlaySpawnSound so we can call the function passing the right weapon channel from P_SpawnPlayerMissile with flag CHANF_OVERLAP
-
-[6fd9189317](https://github.com/emawind84/gzdoom/commit/6fd918931703e5919a139c249b74942aa35cf948) (Emanuele Disco, 2022-12-06)
-> fix: A_SoundPitch and A_SoundVolume replace weapon channel with offhand channel if invoker is the offhand weapon
-
-[fb81c20d27](https://github.com/emawind84/gzdoom/commit/fb81c20d27ab470981866bf59b7a88ccbec452bf) (Emanuele Disco, 2022-12-05)
-> - moved some dynamic light options in the advanced section
-
-[89f7efac08](https://github.com/emawind84/gzdoom/commit/89f7efac08c426f84336d46996753ae8d8797136) (Emanuele Disco, 2022-12-05)
-> - A_ChangeVelocity don't alter player velocity if vr_recoil is false
-
-[d9c486663c](https://github.com/emawind84/gzdoom/commit/d9c486663c5db3fa66cd3040159e74c95b27174d) (Emanuele Disco, 2022-12-05)
-> - A_FireProjectile fixed wrong angle and pitch when called from weapon (will use the correct orientation of the weapon in vr)
-
-[c99ad361a3](https://github.com/emawind84/gzdoom/commit/c99ad361a3fc900711ba058d80d450e08c3be0d2) (Emanuele Disco, 2022-12-05)
-> - added three options under vr menu to offset the weapon position in vr
-
-[5873990c08](https://github.com/emawind84/gzdoom/commit/5873990c08deb2e841e564c2706ccb9ec909c115) (Emanuele Disco, 2022-12-03)
-> - added rollsprite flag to PhoenixFX2 projectile and also set the roll based on the weapon orientation
-
-[7744df87de](https://github.com/emawind84/gzdoom/commit/7744df87ded81cc0470e75c893fb9e65c66174a9) (Emanuele Disco, 2022-12-02)
-> - added three options to misc menu, since we can not change them from the launcher on qzd. load lights, load brightmaps and disable autoload. - removed option for IWAD selection from the menu since it doesn't work on qzd.
-
-[58505e4f59](https://github.com/emawind84/gzdoom/commit/58505e4f59b5375f642c78f7bb93f0c879d659bd) (Emanuele Disco, 2022-12-01)
-> - A_FirePhoenixPL2 will use weapon orientation for x y offset
-
-[8eaf3edd04](https://github.com/emawind84/gzdoom/commit/8eaf3edd04ee174aa969bf83b13e4fa80cf47820) (Emanuele Disco, 2022-12-01)
-> - A_ThrowGrenade will use weapon orientation to calculate grenade position and velocity
-
-[0a8713657d](https://github.com/emawind84/gzdoom/commit/0a8713657d0b8c76e1a6ae10a050b28f85304915) (Emanuele Disco, 2022-11-29)
-> - P_RailAttack will use weapon position, yaw, pitch and roll for the offset_xy and offset_z properties.
-
-[bbc90b9a47](https://github.com/emawind84/gzdoom/commit/bbc90b9a47a29824ca9c91b337e30499e23e803f) (Emanuele Disco, 2022-11-29)
-> - changed LineAttack to handle offset x, y and z properties using yaw, pitch and roll from vr weapon. LAF_ABSPOSITION and LAF_ABSOFFSET flags are not affected by the new logic and mantain the original behavior.
-
-[429e3b9d6c](https://github.com/emawind84/gzdoom/commit/429e3b9d6c655d2e249af49d0ebebd8e1b87a3c1) (Emanuele Disco, 2022-11-29)
-> - added new flag CVF_RELATIVETOWEAPON to A_ChangeVelocity. When using this flag the velocity vector will be changed in relation to the weapon angle, yaw and roll. The default behavior is retained when this new flag is not passed. CVF_RELATIVE will override the new flag and player angle will be used instead so it should not be used together with the new flag.
-
-[eb51d36f20](https://github.com/emawind84/gzdoom/commit/eb51d36f203f39c5f58e4a0b05b7472b2f7fbdb3) (Emanuele Disco, 2022-11-29)
-> - A_SpawnItemEx added new flag SXF_RELATIVETOWEAPON. When this flag is passed to the action, current weapon position, yaw, pitch and roll will be used for the position offset and velocity calculation. The default behavior is retained and player angle will be used to calculate the offset and velocity when this new flag is not passed. SXF_ABSOLUTEPOSITION, SXF_ABSOLUTEVELOCITY and SXF_ABSOLUTEANGLE are ignored when sending the new flag.
 
 [d00ef69f58](https://github.com/emawind84/gzdoom/commit/d00ef69f5881724936ae8a12c5322dbf610affd8) (Emanuele Disco, 2022-11-29)
 > - changed A_FireBullets, A_FireProjectile to work with new SpawnPlayerMissile handling offset internally when using vr weapons.
