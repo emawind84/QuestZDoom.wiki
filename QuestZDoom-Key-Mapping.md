@@ -33,5 +33,9 @@
 | axis8minus  | R Grip + R Joy Down  |
 | axis7plus   | R Grip + R Joy Left  |
 | axis7minus  | R Grip + R Joy Right |
+| joy7        | L Thumb Rest         |
+| joy8        | R Grip + L Thumb Rest|
+| joy5        | R Thumb Rest         |
+| joy6        | R Grip + R Thumb Rest|
 
 
