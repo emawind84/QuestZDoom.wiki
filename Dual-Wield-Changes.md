@@ -43,10 +43,11 @@ _double AttackRoll_
 
 _vector3 AttackDir(Actor actor, double angle, double pitch)_
 
-**Usage**
+***Usage***
+
 Return the current direction of the main weapon in relation to the orientation of the given actor, angle and pitch are not offset, they are the addition of the actual angle of the actor + offset if exists.
 
-**Parameters**
+***Parameters***
 * _actor_ - this is the player actor
 * _angle_ - yaw angle of the player + offset angle (you want the offset if you are calculating the speed vector but NOT for the spawn position)
 * _pitch_ - pitch angle of the player + offset angle (you want the offset if you are calculating the speed vector but NOT for the spawn position)
@@ -62,14 +63,17 @@ _double OffhandRoll_
 
 _vector3 OffhandDir(Actor actor, double angle, double pitch)_
 
-**Usage**
+***Usage***
+
 Return the current direction of the offhand weapon in relation to the orientation of the given actor, angle and pitch are not offset, they are the addition of the actual angle of the actor + offset if exists.
 
-**Parameters**
+***Parameters***
 * _actor_ - this is the player actor
 * _angle_ - yaw angle of the player + offset angle (you want the offset if you are calculating the speed vector but NOT for the spawn position)
 * _pitch_ - pitch angle of the player + offset angle (you want the offset if you are calculating the speed vector but NOT for the spawn position)
 > You can find an example that might help you understand the use of this function in the implementation of P_RailAttack, there is also an example at the end of this document
+
+---
 
 ### Weapon flags:
 
@@ -95,6 +99,7 @@ The following flags can be used to tell to shoot from the offhand instead of mai
 ### RailAttack flags
 `RAF_ISOFFHAND`
 
+---
 
 ### SpawnSubMissile
 
@@ -112,8 +117,9 @@ Actor, Actor **SpawnPlayerMissile**(class<Actor> type, double angle = 1e37, doub
     - `ALF_ISOFFHAND` - the weapon should be considered as offhand weapon.
   * **pitch**: can be used to change the pitch of the missile, default to player pitch.
 
+---
 
-## Example
+## ZScript Example
 
 _Action that make use of weapon position data to calculate spawned object position and velocity vector_
 
