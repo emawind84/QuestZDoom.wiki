@@ -31,19 +31,27 @@ Under the controls menu you find a new command named `Update missing defaults`, 
 
 ### PlayerInfo:
 
-bool OverrideAttackPosDir
+`bool OverrideAttackPosDir`
 
-vector3 AttackPos
-double AttackAngle
-double AttackPitch
-double AttackRoll
-vector3 AttackDir
+`vector3 AttackPos`
 
-vector3 OffhandPos
-double OffhandAngle
-double OffhandPitch
-double OffhandRoll
-vector3 OffhandDir
+`double AttackAngle`
+
+`double AttackPitch`
+
+`double AttackRoll`
+
+`vector3 AttackDir`
+
+`vector3 OffhandPos`
+
+`double OffhandAngle`
+
+`double OffhandPitch`
+
+`double OffhandRoll`
+
+`vector3 OffhandDir`
 
 ### Weapon flags:
 
