@@ -75,6 +75,15 @@ Return the current direction of the offhand weapon in relation to the orientatio
 
 ---
 
+### Buttons:
+
+|    ACS Definition   |        Corresponding action        |
+|:-------------------:|:----------------------------------:|
+| BT_OFFHANDATTACK    | Fire primary with offhand weapon   |
+| BT_OFFHANDALTATTACK | Fire secondary with offhand weapon |
+| BT_OFFHANDRELOAD    | Reload with offhand weapon         |
+| BT_MAINHANDRELOAD   | Reload with mainhand weapon        |
+
 ### Weapon flags:
 
 `WEAPON.OFFHANDWEAPON` - The weapon will be placed on the offhand
