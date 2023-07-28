@@ -21,7 +21,7 @@ The function will use the angle and pitch of the weapon to find a target, will s
 
 ### **A_SpawnItemEx**
 > _New flags:_
-  * `SXF_RELATIVETOWEAPON` - the position and velocity vector or the spawned actor will be changed in relation to the weapon current position and rotation. The original behavior is retained when this new flag is not passed.
+  * `SXF_RELATIVETOWEAPON` - the position and velocity vector or the spawned actor will be changed in relation to the weapon current position and rotation. The original behavior is retained when this new flag is not passed. **When passing velocity and offset vectors with this flag you don't need to account for the caller pitch and roll, just pass absolutle values as if the weapon has roll and pitch 0**.
 
 ### **A_ChangeVelocity**
 > _New flags:_
