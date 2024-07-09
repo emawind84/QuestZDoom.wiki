@@ -99,6 +99,10 @@ The following flags can be used to tell to shoot from the offhand instead of mai
 ### LineAttack flags:
 `LAF_ISOFFHAND`
 
+### LineTrace flags:
+`TRF_ISOFFHAND`
+`TRF_USEWEAPON`
+
 ### SpawnPlayerMissile flags:
 `ALF_ISOFFHAND`
 
