@@ -100,8 +100,9 @@ The following flags can be used to tell to shoot from the offhand instead of mai
 `LAF_ISOFFHAND`
 
 ### LineTrace flags:
-`TRF_ISOFFHAND`
-`TRF_USEWEAPON`
+`TRF_ISOFFHAND` - The weapon should be considered as offhand weapon
+
+`TRF_USEWEAPON` - The line originates from the calling actor's weapon (default to ReadyWeapon)
 
 ### SpawnPlayerMissile flags:
 `ALF_ISOFFHAND`
