@@ -10,9 +10,10 @@ Other options available are `60`, `72`, `80`, `90` and `120Hz` if the headset su
 Dynamic Light Options
 ---
 
-`Light shadowmaps` - Better to keep disabled, walls will generate shadows depending on dynamic lights nearby.
+![image](https://github.com/user-attachments/assets/0429c3bb-5f60-4a29-8c48-acc75691da60)
 
-`Light buffer type` - Choose `SSBO` for better stability, on Quest 1 `UBO` can be used instead to improve fps.
+
+`Light shadowmaps` - Better to keep disabled, walls will generate shadows depending on dynamic lights nearby.
 
 `Light cull distance` - How far dynamic lights are rendered in relation to the player camera. Keeping this value relatively low can improve performance on big rooms with many dynamic lights. Lights behind walls do not cause any problems and they are not affected by this option.
 
@@ -29,14 +30,18 @@ Dynamic Light Options
 `Light range limit` - Limit the light contribution of a single light source to the overall illumination of the place surrounding the light source.
 Greatly improve performance with many light sources positioned a short distance from each other.
 
-![image](https://cdn.discordapp.com/attachments/1039438045398712360/1039571480838684692/image.png)
+![image](https://github.com/user-attachments/assets/3d438885-70b0-409e-b642-035b62657d43)
 
 You can disable the three options by lowering the values down to 0 so you can compare before and after.
 You should also play with 'Light cull distance'.
 If you lower the last three options too much lights will start switching off depending on where you look and where you are, you can reduce the cull distance to reduce this kind of effect.
 
-OpenGL Options
+Hardware Rendering Options
 ---
+
+![image](https://github.com/user-attachments/assets/71da2900-6688-4785-a595-212534ed71f5)
+
+`Storage buffer type` - Choose `SSBO` for better stability, on Quest 1 `UBO` can be used instead to improve fps.
 
 `Sprite Cull Distance` - How far sprites are rendered in relation to the player camera. Monsters will still be there, you just don't see them but they might see you!
 Recommended value: `2000`.
@@ -55,5 +60,12 @@ Recommended value: `3000`.
 `Render the skydome` - Will replace the skybox with a color matching the original skybox, it will improve performance quiet a lot.
 
 `Reflections` - Just keep them disabled, performance are greatly affected by reflections.
+
+PostProcessing
+---
+
+![image](https://github.com/user-attachments/assets/dd748a6a-def8-4326-a571-e30e4119734c)
+
+These three options can improve performance on mobile
 
 ---
